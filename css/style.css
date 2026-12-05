@@ -77,3 +77,8 @@ img{max-width:100%}
 .area{border:1px solid var(--line)}
 .nav{background:rgba(7,10,28,.65)}
 @media (prefers-reduced-motion:reduce){.o{animation:none}}
+
+.hero{grid-template-columns:1fr;justify-items:center;text-align:center}
+.hero p{margin-inline:auto}
+.hero .actions{justify-content:center}
+.featured-art span{background:#0b0e26;color:#fff;border:3px solid #fff;box-shadow:0 8px 24px rgba(0,0,0,.35)}
