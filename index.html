@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Damian Borda · Desarrollo de Software</title>
+<meta name="description" content="Portafolio de Damian Ignacio Borda Mehua: estudiante de Desarrollo de Software en SENATI y Técnico Funcional en Deister Software. Lima, Perú.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#inicio">Damian Borda</a>
+  <nav>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#tecnologias">Tecnologías</a>
+    <a href="#formacion">Formación</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <div class="hero-text">
+    <p class="hello">Hola, soy</p>
+    <h1>Damian Ignacio Borda Mehua</h1>
+    <p class="lead">Estudiante de Desarrollo de Software en SENATI y Técnico Funcional en Deister Software. Me interesa construir soluciones útiles para personas y organizaciones.</p>
+    <pre class="code" aria-label="Resumen en formato de código"><code>const yo = {
+  carrera: "Desarrollo de Software",
+  puesto: "Técnico Funcional",
+  empresa: "Deister Software",
+  lugar: "Lima, Perú",
+  stack: ["Java", "Python", "C#", "JavaScript", "SQL"]
+};</code></pre>
+    <div class="actions">
+      <a class="btn primary" href="#proyectos">Ver proyectos</a>
+      <a class="btn" href="#contacto">Contactarme</a>
+      <!-- EDITA: reemplaza TU-USUARIO y TU-PERFIL -->
+      <a class="btn ghost" href="https://github.com/TU-USUARIO" target="_blank" rel="me noopener">GitHub</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/TU-PERFIL" target="_blank" rel="me noopener">LinkedIn</a>
+    </div>
+  </div>
+  <div class="fan" aria-hidden="true">
+    <div class="c c1">D</div><div class="c c2">K</div><div class="c c3">7</div><div class="c c4">+4</div>
+  </div>
+</section>
+
+<section id="sobre-mi">
+  <h2>Sobre mí</h2>
+  <div class="two">
+    <p>Vivo en Lima, Perú. Desde 2024 estudio Desarrollo de Software en SENATI, donde trabajo con programación, bases de datos y análisis de sistemas. En paralelo, trabajo en Deister Software, un entorno empresarial real donde aprendo cómo los sistemas responden a necesidades concretas de los usuarios.</p>
+    <p>Me gusta explicar con claridad, escuchar al usuario y documentar lo que hago. Aprendo rápido, sigo procesos con orden y trabajo bien en equipo. Fuera del trabajo diseño mi propio juego de cartas bajo el nombre <strong>Dumby Knows</strong>.</p>
+  </div>
+</section>
+
+<section id="experiencia">
+  <h2>Experiencia profesional</h2>
+  <article class="job">
+    <div class="job-head">
+      <h3>Técnico Funcional · Deister Software</h3>
+      <span class="chip">Contrato de 40 h semanales</span>
+    </div>
+    <p>Empecé como practicante y hoy tengo contrato formal. Trabajo en el entorno Axional y uso JavaScript en actividades de interfaces y funcionalidades de sistemas empresariales. He contribuido en tres frentes: para los clientes Bonpreu y Heracles, y para el área de desarrollo de software de la propia empresa.</p>
+    <div class="areas">
+      <!-- EDITA: añade tus funciones y aprendizajes reales en cada área -->
+      <div class="area pending"><h4>Cliente: Bonpreu</h4><p>Funciones y aprendizajes: por completar.</p></div>
+      <div class="area pending"><h4>Cliente: Heracles</h4><p>Funciones y aprendizajes: por completar.</p></div>
+      <div class="area pending"><h4>Desarrollo de software · Deister</h4><p>Funciones y aprendizajes: por completar.</p></div>
+    </div>
+    <p class="note">Por confidencialidad no se muestran proyectos internos, capturas ni código de la empresa.</p>
+  </article>
+</section>
+
+<section id="proyectos">
+  <h2>Proyectos</h2>
+  <article class="featured">
+    <div class="featured-art" aria-hidden="true"><span>Dumby<br>Knows</span></div>
+    <div class="featured-body">
+      <span class="chip red">Proyecto personal destacado</span>
+      <h3>Juego de cartas inspirado en UNO</h3>
+      <p>Idea de juego de cartas independiente, inspirada en UNO, que busco desarrollar en C# con Godot .NET. Combina conceptos de las modalidades Classic, No Mercy, Flip y Flex.</p>
+      <ul class="meta">
+        <li><b>Herramientas:</b> C# y Godot .NET</li>
+        <li><b>Identidad:</b> Dumby Knows</li>
+      </ul>
+      <p class="note">Proyecto independiente. No es un producto oficial de UNO ni tiene relación con sus propietarios.</p>
+    </div>
+  </article>
+
+  <h3 class="sub">Proyectos académicos</h3>
+  <div class="grid">
+    <article class="card"><span class="chip">Académico</span><h4>Matriculas_SanJose</h4><p>Sistema de matrículas con usuarios, docentes, estudiantes, horarios y bloques. Usa MVC; el módulo de usuarios emplea procedimientos almacenados y el resto, Entity Framework.</p><p class="tags">ASP.NET Core MVC · C# · .NET 10 · SQL Server · EF Core</p></article>
+    <article class="card"><span class="chip">Académico</span><h4>Control Académico</h4><p>Aplicación de escritorio para gestionar alumnos, notas y roles. Organizada en capas de entidad, negocio, datos y presentación.</p><p class="tags">Java 17 · NetBeans · Maven · MySQL</p></article>
+    <article class="card"><span class="chip">Académico</span><h4>app-veterinaria</h4><p>Backend con API REST: configuración del entorno, conexión a base de datos y autenticación con Sanctum.</p><p class="tags">PHP · Laravel 13 · MySQL · Sanctum</p></article>
+    <article class="card"><span class="chip">Académico</span><h4>yape_educativo</h4><p>Base de datos educativa inspirada en una billetera digital: usuarios, cuentas, operaciones, sesiones y auditoría. Proyecto independiente, sin relación con Yape.</p><p class="tags">MySQL 8 · SQL</p></article>
+    <article class="card"><span class="chip">Académico</span><h4>Biblioteca PHP/MySQL</h4><p>Gestión de libros, autores y géneros.</p><p class="tags">PHP · MySQL · HTML · XAMPP</p></article>
+  </div>
+</section>
+
+<section id="tecnologias">
+  <h2>Tecnologías y habilidades</h2>
+  <div class="grid cols3">
+    <div class="card"><h4>Intermedio</h4><p class="tags big">Java · Python</p></div>
+    <div class="card"><h4>Básico</h4><p class="tags big">C++</p></div>
+    <div class="card"><h4>Práctica profesional</h4><p class="tags big">JavaScript · Axional</p></div>
+    <div class="card"><h4>Usado en proyectos</h4><p class="tags big">C# · Godot .NET · ASP.NET Core MVC · PHP · Laravel · Java Swing</p></div>
+    <div class="card"><h4>Bases de datos</h4><p class="tags big">MySQL · SQL Server · Consultas SQL · Diseño de bases de datos</p></div>
+    <div class="card"><h4>Procesos y herramientas</h4><p class="tags big">Bizagi · BPMN · Microsoft 365 · Redes (básico)</p></div>
+  </div>
+</section>
+
+<section id="formacion">
+  <h2>Formación y certificaciones</h2>
+  <ul class="timeline">
+    <li><b>SENATI · Desarrollo de Software</b><span>2024 – en curso</span></li>
+    <li><b>Business Process Management – BPM con Bizagi</b><span>UNI, Programa de Iniciación Tecnológica · Junio 2025 · Certificado 017 - 0050987</span></li>
+    <li><b>Fundamentos de Gestión de Proyectos bajo enfoque Scrum</b><span>UNI · 2025</span></li>
+    <li><b>Mantenimiento de computadoras</b><span>Instituto Latino · 2022–2023</span></li>
+    <li><b>Ofimática</b><span>CETPRO Los Libertadores · 2018–2019</span></li>
+  </ul>
+  <h3 class="sub">Idiomas</h3>
+  <ul class="timeline">
+    <li><b>Español</b><span>Nativo</span></li>
+    <li><b>Inglés · B1</b><span>USMP (2022–2023) · ICPNA con certificación SIU-Miami (2025)</span></li>
+  </ul>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Escríbeme o conecta conmigo para hablar de oportunidades de prácticas, trabajo o proyectos.</p>
+  <div class="actions">
+    <!-- EDITA: tus enlaces definitivos -->
+    <a class="btn primary" href="mailto:damianignaciobm@gmail.com">damianignaciobm@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/damian-ignacio-borda-mehuay-35728634a/" target="_blank" rel="me noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/D-Borda62" target="_blank" rel="me noopener">GitHub</a>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="year"></span> Damian Ignacio Borda Mehua · Lima, Perú</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
